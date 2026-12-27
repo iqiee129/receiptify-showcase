@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="450" viewBox="0 0 340 450">
+<rect width="340" height="450" rx="12" fill="#E7E9E3"/>
+<rect x="25" y="16" width="290" height="418" rx="3" fill="#FFFDF5"/>
+<g fill="#202922" font-family="monospace">
+<text x="170" y="53" text-anchor="middle" font-size="20" font-weight="bold">CAMPUS PRINT SHOP</text>
+<text x="170" y="75" text-anchor="middle" font-size="10">FICTIONAL DEMO RECEIPT</text>
+<path d="M45 92H295" stroke="#687064" stroke-dasharray="4 4"/>
+<text x="45" y="119" font-size="13">Date: 12 Dec 2026</text>
+<text x="45" y="143" font-size="13">Receipt: DEMO-004</text>
+<path d="M45 161H295" stroke="#687064" stroke-dasharray="4 4"/>
+<text x="45" y="190" font-size="14">Printing</text><text x="295" y="190" text-anchor="end" font-size="14">RM 5.40</text>
+<text x="45" y="219" font-size="14">Binding</text><text x="295" y="219" text-anchor="end" font-size="14">RM 2.00</text>
+<path d="M45 245H295" stroke="#687064" stroke-dasharray="4 4"/>
+<text x="45" y="277" font-size="20" font-weight="bold">TOTAL</text><text x="295" y="277" text-anchor="end" font-size="20" font-weight="bold">RM 7.40</text>
+<path d="M45 294H295" stroke="#687064" stroke-dasharray="4 4"/>
+<text x="170" y="336" text-anchor="middle" font-size="11">SYNTHETIC EXAMPLE ONLY</text>
+<text x="170" y="357" text-anchor="middle" font-size="11">No real purchase or personal data</text>
+</g></svg>
