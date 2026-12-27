@@ -17,6 +17,20 @@ Irfan Raziq — receipt-field extraction and integration with a privately hosted
 
 Receipts contain useful information, but manually typing merchant names, dates and totals can be time-consuming. Receiptify sends the captured image from a Flutter Android client to a vision model hosted on a laptop. The model extracts fields into structured data, allowing the user to review and correct the result rather than silently accepting uncertain output.
 
+## Android app walkthrough
+
+These unedited 1080 × 2400 screenshots were captured from the Receiptify Test Android emulator on the project laptop. The Home screen is from the integrated Android app. To illustrate the rest of the user journey without transmitting receipts or exposing credentials, the team's existing UI demo APK was used with a fictional receipt and its built-in mock extraction response. The mock-data labels are preserved. These images illustrate the workflow, not a live vision-model accuracy test.
+
+| Scan a receipt | Preview the photo | Extraction progress |
+| :--: | :--: | :--: |
+| <img src="images/home.png" width="234" alt="Receiptify home and capture choices"> | <img src="images/receipt-preview.png" width="234" alt="Fictional receipt preview"> | <img src="images/processing.png" width="234" alt="Mock extraction progress"> |
+
+| Unreadable field flagged | User enters known value | Confirmed summary |
+| :--: | :--: | :--: |
+| <img src="images/review.png" width="234" alt="Review form highlights unreadable receipt number"> | <img src="images/review-corrected.png" width="234" alt="User enters the known synthetic receipt number"> | <img src="images/summary.png" width="234" alt="Confirmed synthetic receipt summary"> |
+
+The example demonstrates why human review matters: the mock response leaves the obscured receipt number blank, a user supplies the known fictional value, and the final summary retains the leading zeroes. The screenshots include no real customer information, service URLs, or API keys. The shared interface is credited to the team; my contribution is the extraction and private AI integration.
+
 ## Architecture
 
 ~~~mermaid
@@ -71,4 +85,4 @@ Try the [missing-total fixture](fixtures/missing-total.json) to see how an unrea
 
 This project combines mobile development, vision-model inference, containerized deployment and private networking. Its design keeps human review in the loop rather than trusting every AI-generated field blindly. Original-project automated tests covered input validation and error states; no public accuracy benchmark or production availability claim is made.
 
-**Status:** Personal portfolio case study with a synthetic input and independent demonstration. Group-owned code and UI assets are not published here.
+**Status:** Personal portfolio case study with a synthetic input and independent demonstration. Group-owned source code and standalone UI assets are not published here; the screenshots document the shared application.
